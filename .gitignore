@@ -1,0 +1,6 @@
+# Generated reports
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
